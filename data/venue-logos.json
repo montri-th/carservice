@@ -1,1 +1,23 @@
-{"meta":{"asOf":"2026-12-24","version":"2026-12-24-r1","count":0,"note":"No venue logo is published in this release; names stand in for logos."},"assets":[]}
+{
+ "meta": {
+  "asOf": "2026-12-25",
+  "version": "2026-12-25-r1",
+  "count": 0,
+  "sprites": [],
+  "delivery": "renditions at most 160 px on the longer side (scripts/logo_sprite.py, rule r3-side160-svg30000-q90-ceil12000); never enlarged, cropped, recoloured or traced",
+  "registry": "CityMETER · Shopping Center demo, data/venue-logos.json (montri-th/shoppingcenter@1dd01bf), matched by venue id only",
+  "masterTab": "The research master of this demo collects no venue mark.",
+  "centersWithLogo": 0,
+  "centers": 1,
+  "roles": {},
+  "sourceLinksWithheld": {},
+  "status": "complete",
+  "coverage": "0 of 1 venues have a mark in the CityMETER · Shopping Center demo; the others show their names.",
+  "rights": "Venue marks remain the property of their owners; collecting a file is not a trademark licence.",
+  "licenseNote": "โลโก้สถานที่เป็นของเจ้าของเครื่องหมาย การเก็บไฟล์ไว้แสดงในเดโมไม่ใช่ใบอนุญาตใช้เครื่องหมายการค้า"
+ },
+ "assets": [],
+ "centers": [],
+ "venues": [],
+ "issues": []
+}
