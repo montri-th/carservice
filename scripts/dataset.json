@@ -184,7 +184,6 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "source_point_accuracy_unverified",
    "source_point_selected"
@@ -192,9 +191,20 @@
   "hostRole": [
    "publisher_host_station_point"
   ],
-  "noneRole": [
+  "unverified": [
+   "publisher_pin_unverified",
+   "not_selected"
+  ],
+  "unverifiedRole": [
    "dated_publisher_branch_point_pending_validation",
    "not_selected"
+  ],
+  "rejectedRole": [
+   "held_conflicting_source_points"
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
  "venueLinks": [
@@ -206,6 +216,22 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "collected": "own",
+   "not_found": "none",
+   "needs_decision": "unsettled"
+  },
+  "rolePattern": "^(โลโก้ตรงแบรนด์/ผู้ให้บริการ|ตราร่วมของแบรนด์/เครือข่าย|ใช้ตราร่วมเป็นตัวเลือกแทน|แบบร่วมเฉพาะสาขา|brand_primary)",
+  "roles": {
+   "โลโก้ตรงแบรนด์/ผู้ให้บริการ": "brand",
+   "brand_primary": "brand",
+   "ตราร่วมของแบรนด์/เครือข่าย": "shared_banner",
+   "ใช้ตราร่วมเป็นตัวเลือกแทน": "shared_banner",
+   "แบบร่วมเฉพาะสาขา": "shared_banner"
+  },
+  "darkPattern": "ใช้บนพื้นมืด"
+ },
  "personLabel": "ศูนย์บริการรถยนต์ (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a service centre or car-care shop a brand's own source lists — a service brand's branch, or a listed installer or dealer of a product brand — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อศูนย์บริการหรือร้านดูแลรถที่แหล่งของแบรนด์ยังระบุ ทั้งสาขาของแบรนด์บริการและร้านตัวแทนติดตั้งของแบรนด์สินค้า เช่น ยาง ฟิล์ม น้ำมันเครื่อง ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
@@ -213,7 +239,7 @@
  "limitations": [
   "Listings are source observations (brands' own branch, dealer and installer lists), not field-verified operating car service centres.",
   "Coverage is what the research collected, not a census of every one of the car service centres in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."
