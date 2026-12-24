@@ -1,0 +1,221 @@
+{
+ "registryId": "research.TH.car_service",
+ "datasetKey": "carService",
+ "datasetName": "CityMETER Car Service Thailand",
+ "nameTh": "ศูนย์บริการรถยนต์",
+ "masterTitle": "CityMETER Car Service Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_HOST_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "notThailand": [
+  "สปป.ลาว"
+ ],
+ "listed": [
+  {
+   "evidence_status": [
+    "source_listed"
+   ],
+   "scope_group": [
+    "owner_approved",
+    "research_extension"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "evidence_status",
+  "scope_group"
+ ],
+ "reviewWords": {
+  "research_review": "scope"
+ },
+ "segments": [
+  {
+   "key": "wash",
+   "th": "ล้างรถและเคลือบสี",
+   "short": "ล้างรถ",
+   "en": "Car wash and detailing",
+   "shortEn": "Wash",
+   "when": [
+    {
+     "segment": [
+      "Automotive glass replacement/repair,film,coating,GPS",
+      "Detailing / PPF",
+      "Detailing / เคลือบปกป้องสี",
+      "Detailing / เคลือบสี / PPF",
+      "Local carcare/detailing/installer lead",
+      "PPF / เคลือบแก้ว / เคลือบเซรามิก / เปลี่ยนสีรถ",
+      "Wrap / Detailing / ฟิล์ม / PPF",
+      "Wrap / PPF / Detailing",
+      "detailing / PPF / เคลือบเซรามิก / dry ice",
+      "ผลิตภัณฑ์เคลือบเซรามิก / certifiedinstaller network",
+      "พรีเมียมดีเทลลิ่ง / เคลือบเซรามิก / training",
+      "ล้างรถ / detailing",
+      "ล้างรถ / detailing / PPF",
+      "ล้างรถ / detailing / ฟิล์ม",
+      "ล้างรถ / detailing / เคลือบสี",
+      "ล้างรถ / detailing / เคลือบเซรามิก / PPF / ฟิล์ม",
+      "ล้างรถ / detailing / เคลือบเซรามิก / ฟิล์ม",
+      "ล้างรถ / detailing / เคลือบแก้ว",
+      "ล้างรถ / detailing / เคลือบแก้ว / PPF",
+      "ล้างรถ / ขัดเคลือบสี",
+      "ล้างรถ / ขัดเคลือบสี / detailing",
+      "ล้างรถ / ขัดเคลือบสี / เคลือบแก้ว",
+      "ล้างรถ / เคลือบสี",
+      "ล้างรถ / เคลือบสี / เคลือบแก้ว",
+      "ล้างรถบริการตนเอง / แฟรนไชส์หยอดเหรียญ",
+      "ล้างรถอัตโนมัติ",
+      "ล้างรถอัตโนมัติ / detailing",
+      "ล้างรถอัตโนมัติ / detailing / เคลือบแก้ว",
+      "ล้างรถอัตโนมัติด่วน",
+      "ล้างรถอัตโนมัติไร้คน",
+      "ล้างรถอัตโนมัติไร้สัมผัส",
+      "เคลือบปกป้องสี",
+      "เคลือบสี / detailing",
+      "เคลือบสี / เครือข่ายdetailer",
+      "เคลือบเซรามิก / PPF / ฟิล์ม / wrap",
+      "เคลือบเซรามิก / detailing",
+      "เคลือบเซรามิก / เครือข่ายติดตั้ง",
+      "เคลือบแก้ว / detailing",
+      "เคลือบแก้ว / detailing / PPF / ฟิล์ม",
+      "แฟรนไชส์ล้างรถ / คาร์แคร์"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "film",
+   "th": "ฟิล์มกรองแสงและฟิล์มกันรอย",
+   "short": "ฟิล์ม",
+   "en": "Window film and paint protection",
+   "shortEn": "Film",
+   "when": [
+    {
+     "segment": [
+      "All-makes automotive accessories,film,maintenance andwash",
+      "Automotive film installer network",
+      "PPF",
+      "PPF / ฟิล์มกรองแสง / เครือข่ายผู้ติดตั้ง",
+      "Wrap / PPF",
+      "Wrap / PPF / ฟิล์มกรองแสง / จุดติดตั้งตามรายชื่อผู้จัดจำหน่าย",
+      "Wrap / PPF / ฟิล์มกรองแสง / ผู้ติดตั้งรับรอง",
+      "ติดตั้งอุปกรณ์รถ / ชนิดงานฟิล์มรอตรวจ",
+      "ฟิล์มกรองแสง / PPF / Wrap / เครือข่ายผู้ติดตั้ง",
+      "ฟิล์มกรองแสง / PPF / เครือข่ายติดตั้ง",
+      "ฟิล์มกรองแสง / PPF / เครือข่ายผู้ติดตั้ง",
+      "ฟิล์มกรองแสง / เครือข่ายผู้ติดตั้ง",
+      "ฟิล์มกันรอยภายใน/ภายนอก / เครือข่ายผู้ติดตั้ง",
+      "ร้านติด PPF / ฟิล์มกรองแสง / ปกป้องภายใน",
+      "ร้านติดฟิล์มกรองแสง / PPF"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tyre",
+   "th": "ยางและ Fast-fit",
+   "short": "ยาง",
+   "en": "Tyres and fast-fit",
+   "shortEn": "Tyres",
+   "when": [
+    {
+     "segment": [
+      "Fast-fit / ยาง / ซ่อมบำรุง",
+      "Fast-fit / ยาง / อะไหล่",
+      "Fast-fit / ยาง / อะไหล่ / อุปกรณ์รถ",
+      "Fast-fit / เช็กระยะ / ซ่อมบำรุง",
+      "Fast-fit หลายยี่ห้อ",
+      "Tyres, oil and battery service",
+      "Tyres,wheels,suspension andoil service",
+      "ยาง / Fast-fit / ซ่อมบำรุง",
+      "ยาง / Fast-fit / บำรุงรักษา",
+      "ยาง / ล้อ / ช่วงล่าง / อุปกรณ์แต่ง",
+      "ยาง / ล้อ / บริการรถ",
+      "ยาง / ล้อแม็ก / ช่วงล่าง",
+      "ยาง / ศูนย์ดูแลรถเครือข่าย",
+      "ยาง / เครือข่ายอู่"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "maintenance",
+   "th": "ซ่อมบำรุง น้ำมันเครื่อง แบตเตอรี่",
+   "short": "ซ่อมบำรุง",
+   "en": "Maintenance, oil and battery",
+   "shortEn": "Service",
+   "when": [
+    {
+     "segment": [
+      "Air-conditioning and automotive service partner network",
+      "All-makes maintenance and repair",
+      "Automotive glass repair/replacement and film",
+      "Automotive glass replacement/repair,film,ADAS network",
+      "Battery replacement and mobile battery service",
+      "Battery replacement andelectricalcheck",
+      "Battery replacement andmobile service",
+      "Diesel fuel-injectionrepairservice network",
+      "Diesel fuel-injectionservice network",
+      "กระจกรถ / ซ่อมเปลี่ยน / ADAS calibration / ฟิล์ม",
+      "ซ่อมบำรุง / น้ำมันเครื่อง / เครือข่ายอู่",
+      "ซ่อมบำรุงหลายยี่ห้อ / งานหนัก / สีตัวถัง",
+      "น้ำมันเครื่อง / อู่บำรุงรักษาเครือข่าย",
+      "น้ำมันเครื่อง / เช็กสภาพ / บำรุงพื้นฐาน",
+      "ศูนย์ซ่อมเร่งด่วนหลายยี่ห้อ",
+      "เปลี่ยนถ่ายน้ำมันเครื่อง / บำรุงพื้นฐาน",
+      "เปลี่ยนถ่ายน้ำมันเครื่อง / เช็กรถ",
+      "แบตเตอรี่ / เปลี่ยนถึงที่ / หน้าร้าน"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "บริการอื่นตามแหล่ง",
+   "short": "อื่น ๆ",
+   "en": "Other services",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "source_point_accuracy_unverified",
+   "source_point_selected"
+  ],
+  "hostRole": [
+   "publisher_host_station_point"
+  ],
+  "noneRole": [
+   "dated_publisher_branch_point_pending_validation",
+   "not_selected"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_qualified_named_host_identity"
+   ]
+  }
+ ],
+ "personLabel": "ศูนย์บริการรถยนต์ (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a service centre or car-care shop a brand's own source lists — a service brand's branch, or a listed installer or dealer of a product brand — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อศูนย์บริการหรือร้านดูแลรถที่แหล่งของแบรนด์ยังระบุ ทั้งสาขาของแบรนด์บริการและร้านตัวแทนติดตั้งของแบรนด์สินค้า เช่น ยาง ฟิล์ม น้ำมันเครื่อง ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
+ "countRuleEn": "One count per service centre or car-care shop a brand's own source still lists — branches of service brands and listed installers or dealers of product brands such as tyres, film and oil — with a province; a shop under several brands is counted once.",
+ "limitations": [
+  "Listings are source observations (brands' own branch, dealer and installer lists), not field-verified operating car service centres.",
+  "Coverage is what the research collected, not a census of every one of the car service centres in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}

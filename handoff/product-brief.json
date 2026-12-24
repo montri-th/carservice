@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentType": "product-brief",
+  "productId": "citymeter-car-service",
+  "productVersion": "0.1.0",
+  "updatedOn": "2026-12-24",
+  "language": "th-TH",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "productName": "CityMETER · Car Service",
+  "repository": "https://github.com/montri-th/carservice",
+  "liveUrl": "https://montri-th.github.io/carservice/",
+  "citymeterPagesUrl": "https://citymeter.pages.dev/carservice/",
+  "releaseTag": "20261224-r1",
+  "delivery": {
+    "cacheTag": "?v=20261224-r1"
+  },
+  "shell": {
+    "name": "citymeter-shell",
+    "version": "0.7.7"
+  },
+  "builtFrom": {
+    "repository": "https://github.com/montri-th/opticalshops",
+    "productVersion": "0.1.9",
+    "commit": "e5bc53c002af6dfe8f55495b0e17c021c38ab008",
+    "recipe": "montri-th/CityMETER docs/new-demo/STARTER.md (archetype brand-shops)"
+  },
+  "registry": {
+    "datasetId": "research.TH.car_service",
+    "datasetGroup": "Location",
+    "productDatasetId": null,
+    "codecDataset": "carService (proposal; production has no dataset of this kind yet)"
+  },
+  "request": "At the owner's request (2026-12-24): a demo web for every dataset that has a research master.",
+  "productStatement": "PRODUCT_STATEMENT.md",
+  "job": "ถ้าจะเปิดศูนย์บริการรถยนต์ที่นี่ จะอยู่ข้างใคร — see which car service brands already stand in a neighbourhood or venue before choosing a site",
+  "rowScopes": {
+    "rows": "the focused selection: pins, counters, table",
+    "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
+    "cohorts": {
+      "listed": 5635,
+      "review": 326,
+      "default": "listed"
+    }
+  },
+  "firstAha": {
+    "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
+    "fixtures": {
+      "areas": [
+        "CMN-TH-0896C12D86",
+        "CMN-TH-D39A6592FC",
+        "CMN-TH-6496E9EC1C"
+      ],
+      "names": [
+        "ถนนโรจนะ–แกนโรงแรมอยุธยาแกรนด์",
+        "พระองค์ดำ–พระองค์ขาว",
+        "แจ้งวัฒนะ 14"
+      ],
+      "brands": 17,
+      "totalBrands": 104,
+      "outlets": 32,
+      "totalOutlets": 5635
+    },
+    "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "data": {
+    "master": {
+      "title": "CityMETER Car Service Thailand — Research Master",
+      "tab": "02_STORES",
+      "exportSha256": "fe07b475a5b1f2f135be1dadc3dff27cc55d7514a0c1c60bf800593d96650b72",
+      "exportedOn": "2026-12-24",
+      "rows": 5961
+    },
+    "countRule": {
+      "th": "นับหนึ่งรายการต่อศูนย์บริการหรือร้านดูแลรถที่แหล่งของแบรนด์ยังระบุ ทั้งสาขาของแบรนด์บริการและร้านตัวแทนติดตั้งของแบรนด์สินค้า เช่น ยาง ฟิล์ม น้ำมันเครื่อง ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
+      "en": "One count per service centre or car-care shop a brand's own source still lists — branches of service brands and listed installers or dealers of product brands such as tyres, film and oil — with a province; a shop under several brands is counted once."
+    },
+    "files": {
+      "data/shops.json": "b7b2320d0783ab47a2a3a33d68b5f3e0f239e24e4cdae3f60d9e4b0c36a1fc3b",
+      "data/neighborhoods.geojson": "0b8a8c9ccd81ddc2bcf43f8fbca2f33ca7f8c1c8272fb3fc0331091ffbeeb43c",
+      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
+      "data/venue-buildings.geojson": "48d471884f9db493cc991b3a0b376e5c7ffaca545277c6d17d7f4c760cd3abbd",
+      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
+      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+    },
+    "counts": {
+      "records": 5961,
+      "listed": 5635,
+      "review": {
+        "held": 151,
+        "historical": 82,
+        "no_province": 88,
+        "scope": 5
+      },
+      "listedPlaced": 3748,
+      "placedBy": {
+        "own": 3476,
+        "host": 271,
+        "venue": 1
+      },
+      "brands": 104,
+      "provinces": 77,
+      "venues": 1,
+      "neighbourhoods": 144,
+      "listedInNeighbourhoods": 286,
+      "segments": {
+        "film": 2051,
+        "other": 845,
+        "maintenance": 826,
+        "tyre": 1408,
+        "wash": 505
+      }
+    },
+    "checkedRange": [
+      "2026-11-04",
+      "2026-11-08"
+    ],
+    "exportedOn": "2026-12-24"
+  },
+  "areaContext": {
+    "measure": "vehicles-new",
+    "kind": "file",
+    "path": "../administrativearea/data/trend/vehicles-new.json",
+    "th": "รถจดทะเบียนใหม่ (รย.1–3)",
+    "en": "New vehicle registrations (types 1–3)",
+    "rule": "context for the area, never a number of customers; no forecast; one definition per line"
+  },
+  "notPublished": [
+    "telephone numbers",
+    "street addresses",
+    "personal names",
+    "researcher notes",
+    "links into the research workspace",
+    "brand and venue logos (this release)"
+  ],
+  "limitations": [
+    "Listings are source observations (brands' own branch, dealer and installer lists), not field-verified operating car service centres.",
+    "Coverage is what the research collected, not a census of every one of the car service centres in Thailand.",
+    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+    "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+    "Do not infer sales, footfall, income or demand from presence."
+  ]
+}
