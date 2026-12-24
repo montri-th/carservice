@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-car-service",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/carservice",
   "liveUrl": "https://montri-th.github.io/carservice/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/carservice/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -41,8 +41,8 @@
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
       "all": 5961,
-      "listed": 5670,
-      "review": 291,
+      "listed": 5697,
+      "review": 264,
       "default": "all"
     },
     "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
@@ -50,8 +50,8 @@
   "everyListing": {
     "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
     "records": 5961,
-    "passTheCountRule": 5670,
-    "withoutAProvince": 71,
+    "passTheCountRule": 5697,
+    "withoutAProvince": 44,
     "outOfTotals": 0,
     "positionNotVerified": 94
   },
@@ -62,16 +62,16 @@
       "areas": [
         "CMN-TH-0896C12D86",
         "CMN-TH-D39A6592FC",
-        "CMN-TH-6496E9EC1C"
+        "CMN-TH-94F11619C5"
       ],
       "names": [
         "ถนนโรจนะ–แกนโรงแรมอยุธยาแกรนด์",
         "พระองค์ดำ–พระองค์ขาว",
-        "แจ้งวัฒนะ 14"
+        "ศรีราชา–เกาะลอย"
       ],
-      "brands": 17,
+      "brands": 19,
       "totalBrands": 119,
-      "listings": 32,
+      "listings": 33,
       "totalListings": 5961
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -94,11 +94,77 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 201,
+    "passTheCountRule": 201,
+    "confirmedByTheReviewOfPublicTenantRosters": 200,
+    "onTheVenuesReferencePoint": 44,
+    "venues": 175
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "listed": [
+        5670,
+        5697
+      ],
+      "inVenue": [
+        1,
+        201
+      ],
+      "listedInVenue": [
+        1,
+        201
+      ],
+      "venues": [
+        1,
+        175
+      ],
+      "noPoint": [
+        2109,
+        2066
+      ],
+      "listedNoPoint": [
+        1906,
+        1890
+      ],
+      "noProvince": [
+        71,
+        44
+      ],
+      "venueMarks": [
+        0,
+        18
+      ],
+      "inHoods": [
+        293,
+        305
+      ],
+      "hoods": [
+        145,
+        147
+      ]
+    },
+    "kindOfSourceCorrected": {
+      "keptBySomebodyElse": 0,
+      "distributorsListOfDealers": 88
+    },
+    "marks": {
+      "marginLeftOut": 11,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 0
+    },
+    "byReview": 200
+  },
   "data": {
     "master": {
       "title": "CityMETER Car Service Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "237428fc502a6ce3fc33c422bd7d2645aa3e392311df8b70e6cb688a09e06c19",
+      "exportSha256": "91b31d0c7c0c6fafce3efa565ed2198171c6bb8015d2fe82b3440b3c96907e79",
       "exportedOn": "2026-12-25",
       "rows": 5961
     },
@@ -107,34 +173,35 @@
       "en": "One count per service centre or car-care shop a brand's own source still lists — branches of service brands and listed installers or dealers of product brands such as tyres, film and oil — with a province; a shop under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "efcf8f1ac02897dd7f6c12e730c3c6419da082527c542e7ae3d70f798ba41160",
-      "data/neighborhoods.geojson": "671bed6f3c604ba9cc00d49944ac2a4b74503a1d59c2053d464f1f6864c12958",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "46be5d4c3d18591417dfac7eabb5ebc9d2613a2f11f820502e87bf1651032410",
-      "data/brand-logos.json": "d9c566b7e0edbf2b03e55010f2e74bff9bd04d495ff6870a7c092aaa74139227",
-      "data/venue-logos.json": "8f11fe39b80a65bfb5c988a5a0a2f4737deef1139ee7249eef750b3747e24058",
-      "assets/brand-logos.svg": "ad174def8c797b8b975289b31db807b6aba31dfb33156d57d45c052a8446a9eb",
-      "assets/brand-logos-manifest.json": "452051a185549b21248fc975be2fa18219f32a2b82706560f55ef5ba6eca347f"
+      "data/shops.json": "c2516cba6e40170374a8f989e6788e7f3217bc59f6af7f0fa5be797a6a14263a",
+      "data/neighborhoods.geojson": "de4320fc3c6a7249e19833b29f80722d4d0819ff2c624f4afcdf0e897894049a",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "bbeea2b57e656c9dcb0c7eedaf301ff52c9c8dc383357f2e7e3d87311dcdb843",
+      "data/brand-logos.json": "0630cadb517ea222b42ac4d5dfb510fd431aa8e96ff60e00c6a837c4c1c62cf0",
+      "data/venue-logos.json": "d763d1cfba1c03c8c0e70fe3d39f470383dae260411101bac15e81fda9dcf75d",
+      "assets/brand-logos.svg": "76c0e8bb47cafd32e81f417dde673941029101ce8efcbc9bbac44814824603d0",
+      "assets/venue-logos.svg": "aa80fd698df6d4bd19b5e30d1bd0cdb4056c716a0ad6f690d078bf3cf6b30092",
+      "assets/brand-logos-manifest.json": "6b0c1f2f23ca10fbcc0143c35a8c16cf577367feb8a5ccfcfdea36ed4d92d79e"
     },
     "counts": {
       "records": 5961,
-      "listed": 5670,
-      "waiting": 291,
-      "withProvince": 5890,
+      "listed": 5697,
+      "waiting": 264,
+      "withProvince": 5917,
       "outOfTotals": 0,
-      "placed": 3852,
+      "placed": 3895,
       "placedBy": {
         "own": 3485,
+        "venue": 44,
         "host": 272,
-        "unverified": 94,
-        "venue": 1
+        "unverified": 94
       },
       "brands": 119,
-      "listedBrands": 106,
+      "listedBrands": 107,
       "provinces": 77,
-      "venues": 1,
-      "neighbourhoods": 145,
-      "inNeighbourhoods": 293,
+      "venues": 175,
+      "neighbourhoods": 147,
+      "inNeighbourhoods": 305,
       "segments": {
         "film": 2195,
         "other": 868,
@@ -145,7 +212,7 @@
       "review": {
         "held": 151,
         "historical": 82,
-        "no_province": 53,
+        "no_province": 26,
         "scope": 5
       }
     },
@@ -178,11 +245,12 @@
         "identity_not_settled": 1,
         "no_file_in_register": 7
       },
-      "spriteBytes": 780252
+      "marginLeftOut": 11,
+      "spriteBytes": 792384
     },
     "venues": {
-      "withMark": 0,
-      "of": 1
+      "withMark": 18,
+      "of": 175
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },

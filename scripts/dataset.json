@@ -16,6 +16,7 @@
  "notThailand": [
   "สปป.ลาว"
  ],
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "evidence_status": [
@@ -212,7 +213,8 @@
    "id": "common_retail_venue_ids",
    "status": "common_retail_venue_link_status",
    "ok": [
-    "source_qualified_named_host_identity"
+    "source_qualified_named_host_identity",
+    "candidate_confirmed_by_citymeter_review"
    ]
   }
  ],
