@@ -2,6 +2,17 @@
 
 Newest first. Figures are listings in the research register on the day it was read, not a count of every shop in Thailand.
 
+## 0.3.0 — 2026-12-25
+
+- A pin and its 3D building, at the owner's request: a listing that is in no linked mall shows the building its own point stands in; where there is none, the nearest building within 25 m, with the distance, a dashed line on the ground and the words “not confirmed as this one”. The camera frames that building, the pin stands on its roof, and the card says which of the two it is. A listing in a mall shows the whole mall as before.
+- Measured on 2026-12-25 with CityMETER's building footprints: of 3,694 listings on a point of their own, 3,584 of them where footprints exist, 1,957 stand in a building (55 %), 1,168 have one within 25 m (33 %) and 459 have none that near. The page asks OpenStreetMap first, so a pin may read differently there.
+- Province › district › subdistrict, at the owner's request: a province shows its districts and a district its subdistricts, by colour, labels and a ranked list with shares and densities; the open one shows its brands, venues, neighbourhoods and listings. 5,151 of 5,917 listings with a province have a district and 3,718 a subdistrict. The rest are counted apart as “not known”, never moved and never hidden.
+- The first finding of every view says where its listings gather: neighbourhoods, provinces, districts or subdistricts.
+- The country opens on its provinces: here the three neighbourhoods with most brands hold under a quarter of them, so the finding names the three provinces with most listings, and the colours and labels of the provinces count listings too.
+- One look for an open place, at the owner's request: a listing that stands alone opens with the same eye-angle camera and the same quiet, see-through surroundings as a listing in a mall, zoomed in until its building is seen among its neighbours; the eye-angle control works there too.
+- Addresses of districts and subdistricts can be shared (`at=BKK/D/1039`, `at=BKK/S/103902`); an unknown code opens the level above it.
+- The data is unchanged: every file under `data/` has the bytes of release 0.2.1. Shared shell 0.8.0.
+
 ## 0.2.1 — 2026-12-25
 
 - Listings linked to their mall or other venue by id: 1 → 201 (1 → 201 of those that pass the count rule), in 175 venues (1 before). Each of them shows the venue's name, its mark when there is one, and every building of the mall when CityMETER · Shopping Center has checked its site.
