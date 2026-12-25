@@ -1,0 +1,11 @@
+{
+ "schema": "citymeter-freshness/1",
+ "demo": "carservice",
+ "builtOn": "2026-12-26",
+ "sources": [
+  {"id": "listings", "th": "รายการศูนย์บริการรถยนต์ · ทะเบียนวิจัย CityMETER", "en": "Listings of car service centres · CityMETER research register", "cycle": "round", "newest": "2026-11-08", "readOn": "2026-12-25", "lateAfterDays": 365, "lane": "B", "uses": ["count", "map", "answer", "ranking"], "from": {"newest": "data/shops.json#meta.asOf", "readOn": "data/shops.json#meta.readOn", "cycle": "DATA_METHOD.md: “ชีตวิจัย CityMETER”"}},
+  {"id": "neighbourhoods", "th": "ขอบเขตย่าน · ทะเบียนย่านกลาง CityMETER", "en": "Neighbourhood outlines · CityMETER central neighbourhood registry", "cycle": "round", "newest": null, "readOn": "2026-12-25", "lateAfterDays": 365, "lane": "B", "uses": ["rank-title"], "from": {"readOn": "data/neighborhoods.geojson#metadata.checkedOn", "cycle": "DATA_METHOD.md: “ทะเบียนย่านกลาง CityMETER”"}},
+  {"id": "vehicles-new", "th": "รถจดทะเบียนใหม่รายเดือน · กรมการขนส่งทางบก", "en": "New vehicle registrations by month · Department of Land Transport", "cycle": "monthly", "newest": null, "readOn": null, "lateAfterDays": 75, "lane": "B", "uses": ["vehicles-new"], "of": {"demo": "administrativearea", "source": "vehicles-new"}}
+ ],
+ "noFigures": {"data/brand-logos.json": "logos", "data/provinces.geojson": "outlines and names of areas and lines", "data/venue-buildings.geojson": "shapes of buildings and grounds", "data/venue-logos.json": "logos"}
+}
