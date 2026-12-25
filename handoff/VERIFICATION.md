@@ -1,10 +1,10 @@
-# Verification record — release 0.2.0 (2026-12-25)
+# Verification record — release 0.2.1 (2026-12-25)
 
 ## Automated
 
-- `npm test`: 176 pass, 0 fail (run 2026-12-25 on the generated repository).
+- `npm test`: 181 pass, 0 fail (run 2026-12-25 on the generated repository).
 - `check-new-demo.mjs` of the demo hub (starter naming citymeter-shell 0.7.8): every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, campus, budget).
-- Data: the page's default view holds every listing of the export (5,961); 5,670 of them pass the sheet's count rule. The sheet was read on 2026-12-25; the export's SHA-256 is `237428fc502a6ce3fc33c422bd7d2645aa3e392311df8b70e6cb688a09e06c19`.
+- Data: the page's default view holds every listing of the export (5,961); 5,697 of them pass the sheet's count rule. The sheet was read on 2026-12-25; the export's SHA-256 is `91b31d0c7c0c6fafce3efa565ed2198171c6bb8015d2fe82b3440b3c96907e79`.
 - Brand marks: 111 of 119 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
 - Contact data: no published file carries a telephone number, an e-mail address or a LINE account, read percent-decoded too; 71 source links are withheld for that reason.
 
@@ -13,18 +13,20 @@
 - 2026-12-25, headless Chromium with software WebGL, the files of this release served from a local web server beside what the sibling demos publish. The basemap's tile host is not reachable there, so the basemap itself (roads, water, context buildings) was empty.
 - Five views: Thai, light, 1440 × 900 · English, dark, 1440 × 900 · Thai, light, 393 × 740 · English, dark, 393 × 740 · Bangkok in Thai, light, 1440 × 900.
 - In all five: no error in the console, no failed request of the page's own, no sideways scroll, no clipped text, no text under 12 px, no English string missing (`window.__citymeterI18n.missing` empty), no map label that reads 0.
-- What the first view said: “5,961 รายการในทะเบียนวิจัย · 5,670 ผ่านเกณฑ์นับของชีต · 291 รอตรวจหรือไม่นับ” · “14% ของแบรนด์อยู่ใน 3 ย่านนี้ ถนนโรจนะ–แกนโรงแรมอยุธยาแกรนด์ · พระองค์ดำ–พระองค์ขาว · แจ้งวัฒนะ 14 17 จาก 119 แบรนด์ · 32 จาก 5,961 รายการ”; in English: “5,961 listings in the research register · 5,670 pass the sheet’s count rule · 291 wait for a check or are not counted”. The legend read “จังหวัด · จำนวนแบรนด์”; Bangkok: “1,238 รายการในทะเบียนวิจัย · 1,152 ผ่านเกณฑ์นับของชีต · 86 รอตรวจหรือไม่นับ”.
-- A listing whose position is not verified: its pin is a hollow ring and the panel says so.
+- What the first view said: “5,961 รายการในทะเบียนวิจัย · 5,697 ผ่านเกณฑ์นับของชีต · 264 รอตรวจหรือไม่นับ” · “16% ของแบรนด์อยู่ใน 3 ย่านนี้ ถนนโรจนะ–แกนโรงแรมอยุธยาแกรนด์ · พระองค์ดำ–พระองค์ขาว · ศรีราชา–เกาะลอย 19 จาก 119 แบรนด์ · 33 จาก 5,961 รายการ”; in English: “5,961 listings in the research register · 5,697 pass the sheet’s count rule · 264 wait for a check or are not counted”. The legend read “จังหวัด · จำนวนแบรนด์”; Bangkok: “1,254 รายการในทะเบียนวิจัย · 1,168 ผ่านเกณฑ์นับของชีต · 86 รอตรวจหรือไม่นับ”.
+- A listing in a mall (B-Quik, Megabangna) in Thai on a light desktop and in English at 393 px, with stand-in building tiles: every building of the mall's checked site is drawn (89); the listing stands on the mall's reference point and the panel says so; its mark stands beside its pin.
+- The whole country and one province (CBI) in Thai on a light desktop and in English at 393 px: no error, no sideways scroll, no clipped text, no label that reads 0.
 
 ## Live
 
 - Release 0.1.0 was published on 24 December 2026; the files GitHub Pages served were compared byte for byte with the repository: 107 of 107 the same.
-- The live check of release 0.2.0 is written here after it is published.
+- Release 0.2.0 was published on 25 December 2026; the files GitHub Pages served were compared byte for byte with the repository: all the same.
+- The live check of release 0.2.1 is written here after it is published.
 
 ## Not checked
 
 - Whether each listing is an open shop today (no field visit).
 - Whether each brand's mark is its current one (the research register's file is taken as it is).
 - Browsers other than Chromium.
-- A mall's campus with the real building tiles: the tile host is not reachable where this release was built, so it was drawn with stand-in buildings in three demos of the kind; the first look at the real ones is on the published page.
+- A mall's campus with the real building tiles: the tile host is not reachable where this release was built, so it was drawn with stand-in buildings (Beauty Stores and Car Service for release 0.2.1); the real ones are to be looked at on the published page.
 - The English names of brands and shops (they stay as their sources write them).
