@@ -1,6 +1,6 @@
 {
   "name": "citymeter-car-service",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "private": true,
   "type": "module",
   "description": "CityMETER · Car Service — neighbourhood-first map of car service centres in Thailand: brands, venues and the central neighbourhood registry",
