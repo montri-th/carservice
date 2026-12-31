@@ -1,0 +1,200 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 27,
+ "groups": {
+  "CS-BR-001": {
+   "group": "Marubeni",
+   "th": "มารูเบนิ",
+   "basis": "official page",
+   "source": "Marubeni Corporation",
+   "url": "https://www.marubeni.com/en/news/2026/release/00025.html"
+  },
+  "CS-BR-002": {
+   "group": "Bridgestone",
+   "th": "บริดจสโตน",
+   "basis": "official page",
+   "source": "COCKPIT",
+   "url": "https://cockpit.co.th/contact"
+  },
+  "CS-BR-003": {
+   "group": "PTT Group",
+   "th": "ปตท.",
+   "basis": "official page",
+   "source": "PTT Oil and Retail Business",
+   "url": "https://www.pttor.com/product/commercial/fit-auto"
+  },
+  "CS-BR-004": {
+   "group": "PTG Energy",
+   "th": "พีทีจี เอ็นเนอยี",
+   "basis": "official page",
+   "source": "PTG Energy",
+   "url": "https://www.ptgenergy.co.th/Products/indexautobacs"
+  },
+  "CS-BR-005": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "official page",
+   "source": "Central Retail",
+   "url": "https://www.centralretail.com/en/newsroom/news-and-activities/468/central-retail-marches-ahead-to-position-crc-thai-watsadu-as-no1-in-omnichannel-home-improvement-market"
+  },
+  "CS-BR-006": {
+   "group": "Michelin",
+   "th": "มิชลิน",
+   "basis": "news",
+   "source": "Autoinfo",
+   "url": "https://www.autoinfo.co.th/online/343455"
+  },
+  "CS-BR-007": {
+   "group": "Autocorp Holding",
+   "th": "ออโตคอร์ป โฮลดิ้ง",
+   "basis": "official page",
+   "source": "AUTOCLIK",
+   "url": "https://www.autoclikfastfit.com/th/about-autoclik"
+  },
+  "CS-BR-008": {
+   "group": "MGC-Asia",
+   "th": "เอ็มจีซี-เอเชีย",
+   "basis": "news",
+   "source": "Autoinfo",
+   "url": "https://www.autoinfo.co.th/online/454039/"
+  },
+  "CS-BR-009": {
+   "group": "Ford Motor Company",
+   "th": "ฟอร์ด",
+   "basis": "other page",
+   "source": "me.ford.com",
+   "url": "https://www.me.ford.com/en/are/ownersite/quick-lane/"
+  },
+  "CS-BR-010": {
+   "group": "The Goodyear Tire & Rubber Company",
+   "th": "กู๊ดเยียร์",
+   "basis": "other page",
+   "source": "gyt.listedcompany.com",
+   "url": "https://gyt.listedcompany.com/misc/one-report/20240329-gyt-one-report2023-en.pdf#page=7"
+  },
+  "CS-BR-012": {
+   "group": "Stonepeak",
+   "th": "สโตนพีค",
+   "basis": "other page",
+   "source": "bp.com",
+   "url": "https://www.bp.com/press-and-publications/press-releases/bp-completes-castrol-transaction"
+  },
+  "CS-BR-013": {
+   "group": "Shell",
+   "th": "เชลล์",
+   "basis": "other page",
+   "source": "shell.co.th",
+   "url": "https://www.shell.co.th/th_th/about-us/news-and-publications/media-releases/_jcr_content/root/main/section/list/list_item/links/item5.stream/1716463435138/06c8070943c46e1dc69bb5c9e820e35b63f9942d/2015-shell-Thailand-press-releases-archive-Th.pdf#page=45"
+  },
+  "CS-BR-014": {
+   "group": "Chevron",
+   "th": "เชฟรอน",
+   "basis": "other page",
+   "source": "caltex.com",
+   "url": "https://www.caltex.com/th/motorists/products-and-services/havoline-autopro-workshops/about-havoline-autopro.html"
+  },
+  "CS-BR-015": {
+   "group": "ExxonMobil",
+   "th": "เอ็กซอนโมบิล",
+   "basis": "other page",
+   "source": "pptvhd36.com",
+   "url": "https://www.pptvhd36.com/automotive/news/206290"
+  },
+  "CS-BR-023": {
+   "group": "Toyota",
+   "th": "โตโยต้า",
+   "basis": "news",
+   "source": "Car Wizard",
+   "url": "https://www.carwizard.co.th/fixfit-2026"
+  },
+  "CS-BR-056": {
+   "group": "Eastman",
+   "th": "อีสต์แมน",
+   "basis": "other page",
+   "source": "huperoptik.com.cn",
+   "url": "https://huperoptik.com.cn/en/policy"
+  },
+  "CS-BR-058": {
+   "group": "3M",
+   "th": "3เอ็ม",
+   "basis": "official page",
+   "source": "3M Thailand",
+   "url": "https://www.3m.co.th/3M/th_TH/car-personalization-th/products/automotive-window-tint/"
+  },
+  "CS-BR-059": {
+   "group": "Saint-Gobain",
+   "th": "แซง-โกแบ็ง",
+   "basis": "official page",
+   "source": "Solar Gard",
+   "url": "https://www.solargard.com/find-a-dealer/distributors/"
+  },
+  "CS-BR-060": {
+   "group": "The TPS Group",
+   "th": "ทีพีเอส กรุ๊ป",
+   "basis": "news",
+   "source": "STEK Thailand",
+   "url": "https://www.stek-th.com/en"
+  },
+  "CS-BR-062": {
+   "group": "Avery Dennison",
+   "th": "เอเวอรี่ เดนนิสสัน",
+   "basis": "other page",
+   "source": "graphics.averydennison.com",
+   "url": "https://graphics.averydennison.com/ap-en/home/graphics-products/vehicle-wrapping-films/automotive-window-films.html"
+  },
+  "CS-BR-063": {
+   "group": "Madico",
+   "th": "มาดิโก",
+   "basis": "official page",
+   "source": "Sun-Gard Thailand",
+   "url": "https://www.sungard-thailand.com/"
+  },
+  "CS-BR-077": {
+   "group": "SCP Group",
+   "th": "เอสซีพี กรุ๊ป",
+   "basis": "official page",
+   "source": "SCP Group",
+   "url": "https://scpgroupthailand.com/articles/glanzend/"
+  },
+  "CS-BR-X-00ff69e8484f9654a2": {
+   "group": "Optimum Polymer Technologies",
+   "th": "ออปติมัม พอลิเมอร์ เทคโนโลยีส์",
+   "basis": "official page",
+   "source": "Opti-Coat",
+   "url": "https://opticoat.com/pages/about-optimum-polymer-technologies-and-opti-coat"
+  },
+  "CS-BR-X-11d5024da67e457f28": {
+   "group": "General Motors",
+   "th": "เจนเนอรัล มอเตอร์ส",
+   "basis": "other page",
+   "source": "gmpartscenter.net",
+   "url": "https://www.gmpartscenter.net/who-is-acdelco"
+  },
+  "CS-BR-X-4616dd164e0cfcf75b": {
+   "group": "Bosch Group",
+   "th": "บ๊อช",
+   "basis": "news",
+   "source": "Bosch via RYT9",
+   "url": "https://www.ryt9.com/en/prg/86559"
+  },
+  "CS-BR-X-84856521a650910215": {
+   "group": "General Motors",
+   "th": "เจนเนอรัล มอเตอร์ส",
+   "basis": "official page",
+   "source": "GP Mobility",
+   "url": "https://www.gpmobility.co.th/en/gp-mobility-chevrolet-acdelco-thailand-strategy/"
+  },
+  "CS-BR-X-b0ad7cf5e034b299b9": {
+   "group": "Lintec Corporation",
+   "th": "ลินเทค",
+   "basis": "other page",
+   "source": "wincos-global.com",
+   "url": "https://www.wincos-global.com/why/"
+  }
+ }
+}
