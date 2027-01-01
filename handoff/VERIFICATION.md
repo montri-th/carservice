@@ -1,4 +1,6 @@
-# Verification record — release 0.3.12 (2027-01-01)
+# Verification record — release 0.3.13 (2027-01-01)
+
+**Release 0.3.13 (2027-01-01, cache tag `20270101-r4`):** The round of January gives 35 more places a point: 3,895 → 3,930 of 5,961, so they open on the map and count for the neighbourhoods. citymeter-shell 0.15.0. A map that cannot start says why in plain words, a part of the page whose files a site does not hold leaves itself out, the market section says where a register does not reach, and a new block in it lists what opens, grows or closes near the place, each row with its year and the page it was read from. This demo's own tests pass.
 
 **Release 0.3.12 (2027-01-01, cache tag `20270101-r3`):** Six shops show the name of the shop without its keeper's. No count or point changes. This demo's own tests pass.
 
@@ -28,7 +30,7 @@
 
 - `npm test`: 214 pass, 0 fail (run 2026-12-25 on the generated repository).
 - `check-new-demo.mjs` of the demo hub: every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, campus, budget). It was run from a copy of the hub whose starter names citymeter-shell 0.8.0, beside a demo that carries that shell: the hub's own starter names 0.7.8 until the shell is released to the family, and its `shell` check stops on this release until then.
-- Data: the page's default view holds every listing of the export (5,961); 5,697 of them pass the sheet's count rule. The sheet was read on 2026-12-26; the export's SHA-256 is `f191eed17fe66153ee843c79cb523e2c66da04e2132d3da95843e2b7987f488a`.
+- Data: the page's default view holds every listing of the export (5,961); 5,697 of them pass the sheet's count rule. The sheet was read on 2026-12-26; the export's SHA-256 is `0dbc8064ba22808c4fd6b5513488307383c1ad398bc3ae814299014eaf0fa906`.
 - Brand marks: 111 of 119 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
 - Contact data: no published file carries a telephone number, an e-mail address or a LINE account, read percent-decoded too; 71 source links are withheld for that reason.
 

@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-car-service",
-  "productVersion": "0.3.12",
+  "productVersion": "0.3.13",
   "updatedOn": "2027-01-01",
   "language": "th-TH",
   "languages": [
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/carservice",
   "liveUrl": "https://montri-th.github.io/carservice/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/carservice/",
-  "releaseTag": "20270101-r3",
+  "releaseTag": "20270101-r4",
   "delivery": {
-    "cacheTag": "?v=20270101-r3"
+    "cacheTag": "?v=20270101-r4"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.14.0"
+    "version": "0.15.0"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -51,7 +51,7 @@
     "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
     "records": 5961,
     "passTheCountRule": 5697,
-    "withoutAProvince": 44,
+    "withoutAProvince": 40,
     "outOfTotals": 0,
     "positionNotVerified": 94
   },
@@ -66,10 +66,10 @@
       "read": "one province at a time, when it is opened"
     },
     "listings": {
-      "withProvince": 5917,
-      "withDistrict": 5151,
-      "withSubdistrict": 3718,
-      "withoutAUsablePoint": 2116,
+      "withProvince": 5921,
+      "withDistrict": 5319,
+      "withSubdistrict": 3753,
+      "withoutAUsablePoint": 2085,
       "pointInAnotherDistrict": 72,
       "pointOutsideTheOutlines": 11
     }
@@ -97,7 +97,7 @@
         "Chon Buri",
         "Nonthaburi"
       ],
-      "listings": 1925,
+      "listings": 1927,
       "totalListings": 5961
     },
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection; under 25 % the three provinces with most listings",
@@ -162,8 +162,8 @@
     "master": {
       "title": "CityMETER Car Service Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "f191eed17fe66153ee843c79cb523e2c66da04e2132d3da95843e2b7987f488a",
-      "exportedOn": "2026-12-26",
+      "exportSha256": "0dbc8064ba22808c4fd6b5513488307383c1ad398bc3ae814299014eaf0fa906",
+      "exportedOn": "2027-01-01",
       "rows": 5961
     },
     "countRule": {
@@ -171,10 +171,10 @@
       "en": "One count per service centre or car-care shop a brand's own source still lists — branches of service brands and listed installers or dealers of product brands such as tyres, film and oil — with a province; a shop under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "98f4e3e394e34e1ea054e6e80ea0265245ffd826e86b3ed753ba8e179baa366f",
-      "data/neighborhoods.geojson": "962fd984471e57acc1b3171e969a126ef1b0d5f4408ab24ac48799f6ac486e86",
-      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
-      "data/venue-buildings.geojson": "cb2509cd5dedf3d9f7b57c64e7ba3c9fd3014172af514fe779ad3d98dafd12ed",
+      "data/shops.json": "9d63344ccbdacf26a2d0cd65b527384fcfb7e6569e6bb9775e0be1114b1f2fdf",
+      "data/neighborhoods.geojson": "ab40e83efc7afd9afeb6f76b373e1b3f3cd5804292a9de2d902f8e0cdcd1dc01",
+      "data/provinces.geojson": "c53957d13d552570f7331b2c7cc0943a9dbba20f9555aa31e0ff2239dcbdc6b9",
+      "data/venue-buildings.geojson": "9e80afd5c929b142c6de18e143cf9fca7a3fb0b08659d97df11d3d9e7a4f40e1",
       "data/brand-logos.json": "f32c24d16599aef4de6b75a216aabfba6be44d9c17c67c973a16524e54e96f15",
       "data/venue-logos.json": "2d283947b03a179b4d8a0e342789b92a41b883bae763e6b46fa78e3a3ec7628e",
       "assets/brand-logos.svg": "76c0e8bb47cafd32e81f417dde673941029101ce8efcbc9bbac44814824603d0",
@@ -185,21 +185,21 @@
       "records": 5961,
       "listed": 5697,
       "waiting": 264,
-      "withProvince": 5917,
+      "withProvince": 5921,
       "outOfTotals": 0,
-      "placed": 3895,
+      "placed": 3930,
       "placedBy": {
-        "own": 3484,
+        "own": 3503,
         "venue": 45,
-        "host": 272,
+        "host": 288,
         "unverified": 94
       },
       "brands": 119,
       "listedBrands": 107,
       "provinces": 77,
       "venues": 179,
-      "neighbourhoods": 147,
-      "inNeighbourhoods": 306,
+      "neighbourhoods": 214,
+      "inNeighbourhoods": 468,
       "segments": {
         "film": 2195,
         "other": 868,
@@ -223,7 +223,7 @@
       "2026-11-04",
       "2026-11-08"
     ],
-    "exportedOn": "2026-12-26"
+    "exportedOn": "2027-01-01"
   },
   "areaContext": {
     "measure": "vehicles-new",
