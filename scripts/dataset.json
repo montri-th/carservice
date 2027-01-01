@@ -187,7 +187,8 @@
  "point": {
   "own": [
    "source_point_accuracy_unverified",
-   "source_point_selected"
+   "source_point_selected",
+   "osm_element_matched"
   ],
   "hostRole": [
    "publisher_host_station_point"
@@ -206,6 +207,9 @@
   "raw": [
    "raw_source_latitude",
    "raw_source_longitude"
+  ],
+  "host": [
+   "host_venue_linked"
   ]
  },
  "venueLinks": [
